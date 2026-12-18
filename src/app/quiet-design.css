@@ -142,7 +142,6 @@ body { background: #faf5eb; }
 .fridge-magnet:not([aria-pressed=true]) { border: 1px dashed #89977d; }
 .fridge-magnet:hover, .fridge-magnet:focus-visible { background: #fff9e9b0; }
 .ablation-note { grid-template-columns: 1fr; }
-.teaching-page { padding: 34px clamp(20px,4vw,60px) 50px; background: #fff9ef; }
 .teaching-heading { max-width: 800px; margin: 12px 0 30px; }
 .teaching-heading h1 { font-size: clamp(32px,4.5vw,52px); line-height: 1.15; margin-bottom: 16px; }
 .teaching-heading > p:last-child { font-size: 21px; color: #71583b; }
@@ -150,8 +149,8 @@ body { background: #faf5eb; }
 .course-highlights dt { font: 14px var(--hand); color: #6e654e; }
 .course-highlights dd { margin: 5px 0 0; font-size: clamp(20px,3vw,30px); }
 .teaching-story-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 42px; }
-.teaching-page h2 { font-size: clamp(25px,3vw,32px); line-height: 1.25; }
-.teaching-page p { line-height: 1.65; }
+.teaching-project h2 { font-size: clamp(25px,3vw,32px); line-height: 1.25; }
+.teaching-project p { line-height: 1.65; }
 .lecture-section { margin-top: 40px; padding-top: 32px; border-top: 1px solid #c1ad8c; }
 .lecture-viewer { border: 1px solid #a28d6c; border-radius: 8px; overflow: hidden; background: #fffdf8; }
 .lecture-viewer:focus-visible { outline: 3px solid #316e66; outline-offset: 4px; }
@@ -181,5 +180,19 @@ body { background: #faf5eb; }
   .lecture-toolbar label { width: 100%; }
   .lecture-controls { padding: 10px; }
   .lecture-viewer button { padding: 8px 10px; font-size: 14px; }
-  .teaching-page { padding: 24px 18px 36px; }
+}
+
+/* Teaching lives in the same recipe book as the research project. */
+.teaching-project .teaching-story-grid { gap: 40px; }
+.teaching-project .teaching-story-grid h2 { font-family: var(--hand); font-size: 23px; }
+.teaching-project .lecture-section { margin-top: 32px; }
+@media (max-width:760px) {
+  .teaching-project .teaching-story-grid { grid-template-columns: 1fr; gap: 20px; }
+  .teaching-project .teaching-story-grid .recipe-right { border-left: 0; padding-left: 0; }
+}
+
+.teaching-project .recipe-pastry { width: 80px; }
+@media (max-width:600px) {
+  .teaching-project .recipe-pastry { width: 72px; left: calc(50% - 36px); }
+  .teaching-project .recipe-heading { padding-top: 42px; }
 }

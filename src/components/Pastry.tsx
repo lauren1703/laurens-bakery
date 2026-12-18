@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { useId } from 'react';
 export function Pastry({ kind = 'croissant' }: { kind?: 'croissant' | 'roll' | 'tart' }) {
   const id = useId().replace(/:/g, '');
-  if (kind === 'croissant') return <Image className="pastry-art croissant" src="/art/croissant.webp" width={600} height={400} alt="Golden watercolor croissant" sizes="(max-width: 600px) 130px, 220px" quality={90} />;
+  if (kind === 'croissant') return <Image className="pastry-art croissant" src="/art/storefront-croissant.webp" width={600} height={306} alt="Golden illustrated croissant matching the storefront" sizes="(max-width: 600px) 130px, 220px" quality={90} />;
   return <svg className={`pastry-art ${kind}`} viewBox="0 0 220 140" role="img" aria-label={kind === 'roll' ? 'Cinnamon roll' : 'Apple tart'}>
     <defs><linearGradient id={`${id}-gold`} x1="0" y1="0" x2=".8" y2="1"><stop stopColor="#f9d395"/><stop offset=".5" stopColor="#dda25c"/><stop offset="1" stopColor="#b8773e"/></linearGradient><filter id={`${id}-paper`}><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="12" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
     <g filter={`url(#${id}-paper)`} stroke="#86562f" strokeWidth="1.8" strokeLinejoin="round">
