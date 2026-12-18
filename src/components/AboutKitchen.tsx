@@ -16,7 +16,7 @@ export function AboutKitchen() {
         <p>{about.introduction}</p><p>{about.cafeStory}</p><SocialLinks/>
       </section>
       <section id="fridge" className="fridge-interests" aria-label="A little about me, in fridge magnets">
-        <p className="fridge-invitation">A few things that make me, me.<span>Pick a magnet ↓</span></p>
+        <p className="fridge-invitation">A few things that make me, me.<span>Click a magnet to explore my hobbies ↓</span></p>
         <div className="magnet-collection">{interests.map((interest,index)=><button key={interest.id} className={`fridge-magnet magnet-${interest.color}`} style={{'--magnet-turn': `${[-7,5,-3,5,-5,7][index]}deg`} as React.CSSProperties} aria-pressed={selected === interest.id} aria-controls="fridge-story" onClick={() => setSelected(interest.id)}><HobbyIcon id={interest.id}/><span>{interest.label}</span></button>)}</div>
         <div className="fridge-story" id="fridge-story" role="region" aria-label="Selected magnet story" aria-live="polite" aria-atomic="true"><span className="note-pin" aria-hidden="true"/><h2>{story.label}</h2><p>{story.detail}</p>
           {story.photo && <figure className={`hobby-photo photo-${story.id}`} key={story.id}><a href={story.photo.src} target="_blank" rel="noopener noreferrer" aria-label={`Open the ${story.label.toLowerCase()} photo at full size`}><Image src={story.photo.src} alt={story.photo.alt} width={story.photo.width} height={story.photo.height} sizes="(max-width:600px) 80vw, 400px" quality={85} loading="eager"/></a></figure>}

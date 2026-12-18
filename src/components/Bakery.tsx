@@ -13,6 +13,7 @@ export function Bakery() {
       <Link href="/about" className="room-object baker-object" aria-label="Meet Lauren, the baker"><span className="hanging-note">Meet the baker <span aria-hidden="true">↗</span></span></Link>
       <Link className="room-object experience-object" href="/experience" aria-label="Look at the experience wall"><span className="experience-sign">Experience <span aria-hidden="true">↗</span></span></Link>
       <Link href="/projects/tree-of-thoughts" className="pastry-object featured-pastry research-pastry" aria-label="Open the recipe notebook for Tree of Thoughts"><span className="pastry-card"><strong>Tree of Thoughts <span aria-hidden="true">→</span></strong></span></Link>
+      <Link href="/teaching/backend" className="pastry-object teaching-pastry" aria-label="Explore my backend teaching experience"><span className="pastry-card"><strong>Teaching backend <span aria-hidden="true">→</span></strong></span></Link>
       <button className="room-object connect-object" onClick={openConnect} aria-label="Let’s connect"><span className="object-label">Let’s connect <span aria-hidden="true">↗</span></span></button>
 
     </div>

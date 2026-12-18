@@ -1,6 +1,6 @@
 export const treeOfThoughts = {
   title: 'Tree of Thoughts',
-  subtitle: 'Teaching a language model to explore, evaluate, and backtrack.',
+  subtitle: 'Can an AI solve problems better by exploring more than one approach?',
   course: 'CS 4782 · Deep Learning · Cornell University',
   date: 'May 2026',
   collaborators: ['Jane Tenecota-Villa', 'Jade Lee', 'Lauren Ah-Hot'],

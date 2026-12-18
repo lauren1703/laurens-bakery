@@ -85,3 +85,101 @@ body { background: #faf5eb; }
   .site-header nav { gap: 7px 17px; }
   .site-header nav a { font-size: 13px; }
 }
+
+/* Give first-time visitors context before they explore the bakery. */
+.storefront-tagline { display: block; margin-top: .25em; font: clamp(10px,1.7cqw,17px)/1.2 var(--serif); }
+.storefront-welcome { padding: 12px 24px 20px; text-align: center; background: #fff9ef; }
+.storefront-welcome > p { max-width: 660px; margin: 0 auto 8px; font-size: 16px; line-height: 1.5; }
+.welcome-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px 30px; }
+.welcome-actions a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font: 18px var(--serif); text-decoration: underline; text-underline-offset: 5px; }
+.storefront-page .awning-title { top: 23.7%; height: auto; flex-direction: column; }
+.project-overview, .project-relevance { margin: 30px 0; }
+.project-overview > h2, .project-relevance > h2 { font-size: clamp(25px,3vw,34px); }
+.project-overview p, .project-relevance p { max-width: 780px; line-height: 1.65; }
+.project-takeaway { padding: 22px 26px; border-left: 3px solid #8c9e85; background: #dce3ce50; margin-top: 24px; }
+.project-takeaway h3 { margin-bottom: 8px; font-size: 24px; }
+.project-takeaway p { margin-bottom: 0; }
+@media (min-width:601px) and (min-height:450px) {
+  .site-shell:has(> .storefront-page) { width: min(1200px, calc(100vw - 2 * var(--page-gutter)), calc((100svh - var(--site-header-height,90px) - 2 * var(--page-gutter) - 172px) * 1.5)); }
+}
+@media (max-width:600px) {
+  .storefront-scene { aspect-ratio: 3 / 2; }
+  .storefront-page .awning-title { left: 25%; width: 50%; top: 23.7%; font-size: clamp(16px,4.5cqw,26px); }
+  .storefront-tagline { font-size: clamp(9px,2.1cqw,12px); margin-top: .2em; }
+  .storefront-page .door-hotspot { left: 41%; top: 33%; width: 18%; height: 51%; }
+  .storefront-welcome { padding: 12px 18px 16px; }
+  .storefront-welcome > p { font-size: 15px; line-height: 1.45; }
+  .welcome-actions { gap: 4px 24px; }
+  .welcome-actions a { font-size: 17px; }
+  .project-takeaway { padding: 18px; }
+}
+
+.storefront-welcome > .welcome-tagline { display: none; }
+@media (max-width:600px) {
+  .storefront-tagline { display: none; }
+  .storefront-welcome > .welcome-tagline { display: block; font-size: 17px; margin-bottom: 10px; }
+  .welcome-actions { gap: 4px 12px; }
+  .welcome-actions a { padding: 2px 0; gap: 6px; font-size: 16px; }
+}
+@media (max-width:380px) {
+  .storefront-welcome { padding-bottom: 7px; }
+}
+
+/* Classroom and clearer invitations to explore. */
+.door-tagline { position: absolute; bottom: 4.5%; left: 4%; width: 92%; text-align: center; margin: 0; font-size: clamp(14px,2.7cqw,26px); line-height: 1.3; }
+.is-entering .door-tagline { opacity: 0; transition: opacity .25s; }
+.teaching-pastry { left: 30%; top: 64%; width: 23%; height: 24%; justify-content: flex-end; }
+.teaching-pastry .pastry-card { white-space: normal; text-align: center; }
+.teaching-detail-link { display: inline-flex; flex-direction: column; gap: 5px; max-width: 100%; margin-top: 24px; padding: 16px 22px; background: #dce6d7; color: #304d3f; border: 1px solid #85977a; border-radius: 7px; box-shadow: 2px 3px #879b7b30; text-decoration: none; transition: background .2s, box-shadow .2s; }
+.teaching-detail-link > span { font-size: 22px; line-height: 1.3; }
+.teaching-detail-link small { font: 14px/1.4 var(--serif); }
+.teaching-detail-link:hover { background: #cbdcc5; box-shadow: 2px 4px #879b7b45; }
+.teaching-return { margin-top: 28px; }
+.fridge-invitation span { font: 16px/1.35 var(--serif); color: #294b3d; background: #fff9e9; border: 1px solid #8c9e7c; border-radius: 5px; padding: 10px 12px; margin-top: 12px; box-shadow: 1px 2px #53694f20; }
+.magnet-collection { border-bottom: 1px solid #7d866d; padding-bottom: 18px; }
+.fridge-interests:before { display: none; }
+.fridge-magnet { cursor: pointer; }
+.fridge-magnet:not([aria-pressed=true]) { border: 1px dashed #89977d; }
+.fridge-magnet:hover, .fridge-magnet:focus-visible { background: #fff9e9b0; }
+.ablation-note { grid-template-columns: 1fr; }
+.teaching-page { padding: 34px clamp(20px,4vw,60px) 50px; background: #fff9ef; }
+.teaching-heading { max-width: 800px; margin: 12px 0 30px; }
+.teaching-heading h1 { font-size: clamp(32px,4.5vw,52px); line-height: 1.15; margin-bottom: 16px; }
+.teaching-heading > p:last-child { font-size: 21px; color: #71583b; }
+.course-highlights { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; border-block: 1px solid #c1ad8c; margin: 0 0 38px; padding: 20px 0; }
+.course-highlights dt { font: 14px var(--hand); color: #6e654e; }
+.course-highlights dd { margin: 5px 0 0; font-size: clamp(20px,3vw,30px); }
+.teaching-story-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 42px; }
+.teaching-page h2 { font-size: clamp(25px,3vw,32px); line-height: 1.25; }
+.teaching-page p { line-height: 1.65; }
+.lecture-section { margin-top: 40px; padding-top: 32px; border-top: 1px solid #c1ad8c; }
+.lecture-viewer { border: 1px solid #a28d6c; border-radius: 8px; overflow: hidden; background: #fffdf8; }
+.lecture-viewer:focus-visible { outline: 3px solid #316e66; outline-offset: 4px; }
+.lecture-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 16px; background: #edf0e3; }
+.lecture-toolbar label { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 15px; }
+.lecture-toolbar select { min-height: 44px; max-width: 100%; border: 1px solid #a4a28b; border-radius: 4px; background: #fffdf8; padding: 8px; font: 15px var(--serif); color: var(--ink); }
+.lecture-viewer button { min-height: 44px; padding: 8px 14px; border: 1px solid #9f9276; background: #fff9ea; border-radius: 4px; font: 16px var(--serif); }
+.lecture-viewer button:hover:not(:disabled) { background: #dce6d7; }
+.lecture-viewer button:disabled { opacity: .4; }
+.lecture-slide { aspect-ratio: 16/9; background: #fff; }
+.lecture-slide img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.lecture-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; }
+.lecture-controls p { margin: 0; text-align: center; font-size: 17px; }
+.lecture-controls span { display: block; font: 12px var(--hand); color: #796747; }
+.lecture-caption { font-size: 14px; }
+.lecture-caption a { text-decoration: underline; text-underline-offset: 4px; }
+.lecture-viewer:fullscreen { display: flex; flex-direction: column; border: 0; border-radius: 0; padding: 12px; background: #fff9ef; }
+.lecture-viewer:fullscreen .lecture-slide { flex: 1; min-height: 0; aspect-ratio: auto; }
+@media(max-width:600px) {
+  .teaching-pastry { left: 30%; top: 64%; width: 23%; height: 24%; }
+  .teaching-pastry .pastry-card { padding: 6px 3px; font-size: 11px; }
+  .door-tagline { bottom: 4%; font-size: 14px; }
+  .teaching-story-grid { grid-template-columns: 1fr; gap: 20px; }
+  .course-highlights { gap: 12px; }
+  .course-highlights dd { font-size: 20px; }
+  .lecture-toolbar { flex-wrap: wrap; padding: 10px; }
+  .lecture-toolbar label { width: 100%; }
+  .lecture-controls { padding: 10px; }
+  .lecture-viewer button { padding: 8px 10px; font-size: 14px; }
+  .teaching-page { padding: 24px 18px 36px; }
+}

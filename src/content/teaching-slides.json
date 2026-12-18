@@ -1,0 +1,277 @@
+[
+  {
+    "number": 13,
+    "text": "Course Overview Logistics Routes Databases Relational Databases Abstractions Containerization & DevOps Hack Challenge! Deployment and Services Images + Authentication 9.  AppDev Career Panel! (TBA)",
+    "src": "/teaching/backend/slides/slide-13.webp"
+  },
+  {
+    "number": 14,
+    "text": "Cornell AppDev Let’s Begin!",
+    "src": "/teaching/backend/slides/slide-14.webp"
+  },
+  {
+    "number": 15,
+    "text": "Cornell AppDev Client-Server Model",
+    "src": "/teaching/backend/slides/slide-15.webp"
+  },
+  {
+    "number": 16,
+    "text": "Client Client-Server Model Any computer (i.e. phone, laptop, tablet, etc.) Runs code locally Interacts with the  frontend  of an application Display content Handle user interactions (i.e. clicking a button)",
+    "src": "/teaching/backend/slides/slide-16.webp"
+  },
+  {
+    "number": 17,
+    "text": "Server Client-Server Model Also just a computer Runs  backend  code that handles the data Centralizes access to information Communicates with clients",
+    "src": "/teaching/backend/slides/slide-17.webp"
+  },
+  {
+    "number": 18,
+    "text": "Client-Server  Communication",
+    "src": "/teaching/backend/slides/slide-18.webp"
+  },
+  {
+    "number": 19,
+    "text": "http://www.google.com Client-Server Communication",
+    "src": "/teaching/backend/slides/slide-19.webp"
+  },
+  {
+    "number": 20,
+    "text": "http ://www.google.com Client-Server Communication HyperText Transfer Protocol Defines message formatting and transmission standards Used everywhere",
+    "src": "/teaching/backend/slides/slide-20.webp"
+  },
+  {
+    "number": 21,
+    "text": "http:// www.google.com Client-Server Communication www.google.com is a  domain name Domain != server Domain names need to be translated into an IP address",
+    "src": "/teaching/backend/slides/slide-21.webp"
+  },
+  {
+    "number": 22,
+    "text": "Client-Server Communication Spotify.com 35.186.224.19 Google.com 87.245.200.153 Amazon.com 108.174.10.10",
+    "src": "/teaching/backend/slides/slide-22.webp"
+  },
+  {
+    "number": 23,
+    "text": "Cornell AppDev Response Request Server Client Summary",
+    "src": "/teaching/backend/slides/slide-23.webp"
+  },
+  {
+    "number": 24,
+    "text": "Cornell AppDev Response Request Server Client Summary",
+    "src": "/teaching/backend/slides/slide-24.webp"
+  },
+  {
+    "number": 25,
+    "text": "Request Client-Server Communication Initiated by  client Network call over the internet URL  to indicate request destination Methods  to indicate operation purpose Body  that contains additional data from client",
+    "src": "/teaching/backend/slides/slide-25.webp"
+  },
+  {
+    "number": 26,
+    "text": "Request  URL Client-Server Communication Indicates request destination (also called “endpoint”) Defines a specific  route path  to hit (think of routes like functions) Can integrate data into the URL  Information encoded within the path Query parameters",
+    "src": "/teaching/backend/slides/slide-26.webp"
+  },
+  {
+    "number": 27,
+    "text": "Request  Methods Client-Server Communication 4 main archetypes of operations ( CRUD ): C reate R etrieve U pdate D elete",
+    "src": "/teaching/backend/slides/slide-27.webp"
+  },
+  {
+    "number": 28,
+    "text": "Request  Methods Client-Server Communication POST \t\t\t= information transmission GET       \t\t= information retrieval PUT       \t\t= information revision DELETE  \t= information removal And many more! REST(ful) APIs typically conforms to these methods (Representational State Transfer)",
+    "src": "/teaching/backend/slides/slide-28.webp"
+  },
+  {
+    "number": 29,
+    "text": "Request  Body Client-Server Communication Standardized formats (i.e. plain text,  JSON , HTML, etc.) Contains information necessary for desired operation Username & password for login Image content for media upload Not the only  piece of data attached to request, but most useful { \t“username”: “josh”, \t“password”: “ilovenoodles123” }",
+    "src": "/teaching/backend/slides/slide-29.webp"
+  },
+  {
+    "number": 30,
+    "text": "Example Requests",
+    "src": "/teaching/backend/slides/slide-30.webp"
+  },
+  {
+    "number": 31,
+    "text": "http://www.google.com/search?q=query Example Requests GET",
+    "src": "/teaching/backend/slides/slide-31.webp"
+  },
+  {
+    "number": 32,
+    "text": "http://www.google.com/search?q=query Example Requests GET request GET",
+    "src": "/teaching/backend/slides/slide-32.webp"
+  },
+  {
+    "number": 33,
+    "text": "http:// www.google.com /search?q=query Example Requests GET request Google domain GET",
+    "src": "/teaching/backend/slides/slide-33.webp"
+  },
+  {
+    "number": 34,
+    "text": "http://www.google.com /search ?q=query Example Requests GET request Google domain /search route path GET",
+    "src": "/teaching/backend/slides/slide-34.webp"
+  },
+  {
+    "number": 35,
+    "text": "http://www.google.com/search ?q=query Example Requests GET request Google domain /search route path Query parameters “key1=value1&key2=value2…\" GET",
+    "src": "/teaching/backend/slides/slide-35.webp"
+  },
+  {
+    "number": 36,
+    "text": "http://www.google.com/login Example Requests POST {“username”: “josh”, “password”: “ilovenoodles123”}",
+    "src": "/teaching/backend/slides/slide-36.webp"
+  },
+  {
+    "number": 37,
+    "text": "http://www.google.com/login Example Requests POST request POST {“username”: “josh”, “password”: “ilovenoodles123”}",
+    "src": "/teaching/backend/slides/slide-37.webp"
+  },
+  {
+    "number": 38,
+    "text": "http://www.google.com /login Example Requests POST request /login route path POST {“username”: “josh”, “password”: “ilovenoodles123”}",
+    "src": "/teaching/backend/slides/slide-38.webp"
+  },
+  {
+    "number": 39,
+    "text": "http://www.google.com/login Example Requests POST request /login route path Request body in JSON format (must be double-quotes!) POST {“username”: “josh”, “password”: “ilovenoodles123”}",
+    "src": "/teaching/backend/slides/slide-39.webp"
+  },
+  {
+    "number": 40,
+    "text": "Cornell AppDev Response Request Server Client Summary",
+    "src": "/teaching/backend/slides/slide-40.webp"
+  },
+  {
+    "number": 41,
+    "text": "Cornell AppDev Response Request Server Client Summary",
+    "src": "/teaching/backend/slides/slide-41.webp"
+  },
+  {
+    "number": 42,
+    "text": "Response Client-Server Communication Triggered by client  request Returns confirmation of requested operation Response codes  used to indicate success at abstract level Sends meaningful data in a  body  just like a request",
+    "src": "/teaching/backend/slides/slide-42.webp"
+  },
+  {
+    "number": 43,
+    "text": "Response Codes Client-Server Communication Indicates status of requested resource Sent accompanying the response body 200  -> OK 404  ->  Not Found 500 -> Internal Server Error",
+    "src": "/teaching/backend/slides/slide-43.webp"
+  },
+  {
+    "number": 44,
+    "text": "Example Responses",
+    "src": "/teaching/backend/slides/slide-44.webp"
+  },
+  {
+    "number": 45,
+    "text": "http://www.google.com/search?q=query Example Responses GET {   “count”: 100,   “result”: [{…},…] } 200 Body Status Code",
+    "src": "/teaching/backend/slides/slide-45.webp"
+  },
+  {
+    "number": 46,
+    "text": "http://www.google.com/login Example Responses POST 200 Body Status Code {   “success”: true,   “data”: {…} }",
+    "src": "/teaching/backend/slides/slide-46.webp"
+  },
+  {
+    "number": 47,
+    "text": "http://www.google.com/login Example Responses POST 401 Body Status Code {   “success”: false,   “error”: “…” }",
+    "src": "/teaching/backend/slides/slide-47.webp"
+  },
+  {
+    "number": 48,
+    "text": "Summary",
+    "src": "/teaching/backend/slides/slide-48.webp"
+  },
+  {
+    "number": 49,
+    "text": "Cornell AppDev Summary Requst Server Client",
+    "src": "/teaching/backend/slides/slide-49.webp"
+  },
+  {
+    "number": 50,
+    "text": "Cornell AppDev Request Route triggered Data operation Return response Server Client Summary",
+    "src": "/teaching/backend/slides/slide-50.webp"
+  },
+  {
+    "number": 51,
+    "text": "Cornell AppDev Client Request Route triggered Data operation Return response Server Summary",
+    "src": "/teaching/backend/slides/slide-51.webp"
+  },
+  {
+    "number": 52,
+    "text": "Cornell AppDev Client Route triggered Data operation Return response Server Summary Request",
+    "src": "/teaching/backend/slides/slide-52.webp"
+  },
+  {
+    "number": 53,
+    "text": "Cornell AppDev Client Route triggered Data operation Return response Server Summary Request",
+    "src": "/teaching/backend/slides/slide-53.webp"
+  },
+  {
+    "number": 54,
+    "text": "Cornell AppDev Response Request Server Client Summary",
+    "src": "/teaching/backend/slides/slide-54.webp"
+  },
+  {
+    "number": 55,
+    "text": "Question: Is server = database?",
+    "src": "/teaching/backend/slides/slide-55.webp"
+  },
+  {
+    "number": 56,
+    "text": "Cornell AppDev Response Request Server Client Summary Data! Database (type of server)",
+    "src": "/teaching/backend/slides/slide-56.webp"
+  },
+  {
+    "number": 57,
+    "text": "How about eatery?",
+    "src": "/teaching/backend/slides/slide-57.webp"
+  },
+  {
+    "number": 58,
+    "text": "Client Response Request Server Data! Database (type of server) https://eatery-blue-backend.cornellappdev.com/ Domain name",
+    "src": "/teaching/backend/slides/slide-58.webp"
+  },
+  {
+    "number": 59,
+    "text": "Questions?",
+    "src": "/teaching/backend/slides/slide-59.webp"
+  },
+  {
+    "number": 60,
+    "text": "Pre-Demo Knowledge Check",
+    "src": "/teaching/backend/slides/slide-60.webp"
+  },
+  {
+    "number": 61,
+    "text": "Documentation Pre-Demo Knowledge Check Documentation is super important for you and others who use your code to be able to understand its functionalities",
+    "src": "/teaching/backend/slides/slide-61.webp"
+  },
+  {
+    "number": 62,
+    "text": "Documentation Pre-Demo Knowledge Check Documentation is super important for you and others who use your code to be able to understand its functionalities def get_task (task_id) : # returns the task with the id `task_id` …",
+    "src": "/teaching/backend/slides/slide-62.webp"
+  },
+  {
+    "number": 63,
+    "text": "Documentation Pre-Demo Knowledge Check That being said, avoid commenting code where self-explanatory or not necessary",
+    "src": "/teaching/backend/slides/slide-63.webp"
+  },
+  {
+    "number": 64,
+    "text": "Documentation Pre-Demo Knowledge Check That being said, avoid commenting code where self-explanatory or not necessary const items =  [...]; const data_loaded = false ; // checks if data has been loaded const user =  {...};",
+    "src": "/teaching/backend/slides/slide-64.webp"
+  },
+  {
+    "number": 65,
+    "text": "Debugging Pre-Demo Knowledge Check The process of removing errors from our code We will be using Postman to debug our backend code and will demonstrate shortly!",
+    "src": "/teaching/backend/slides/slide-65.webp"
+  },
+  {
+    "number": 66,
+    "text": "Virtual Environments Pre-Demo Knowledge Check Creates an isolated environment for Python projects Virtual environments contain packages of specified versions Useful when working on multiple projects Ex: one  project requires Flask 2.0.0 and another requires Flask 1.0.2 Don’t forget to activate/deactivate!!",
+    "src": "/teaching/backend/slides/slide-66.webp"
+  },
+  {
+    "number": 67,
+    "text": "Action Items Logistics Join  Ed Discussion  by SATURDAY 11:59 pm – link on textbook If you are not added to CMS by the end of the weekend, email  cornellappdevcourses@gmail.com Good luck, y’all got this!",
+    "src": "/teaching/backend/slides/slide-67.webp"
+  }
+]
